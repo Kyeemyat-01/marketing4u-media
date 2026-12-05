@@ -160,7 +160,7 @@ function page(spec){
   };
   const extra = (STY[st]||'') ;
   const mast = st==='editorial' ? `<div class="mast">Marketing 4U<span>${esc(spec.section||'BUSINESS GROWTH NOTES')}</span></div>` : '';
-  const band = st==='split' ? `<div class="band"><div class="tp"><span>Marketing 4U</span><span>${esc(spec.bandNote||'')}</span></div><div class="lb">${md(label)}</div></div>` : '';
+  const band = st==='split' ? `<div class="band"><div class="tp"><span>${esc(spec.bandNote||'')}</span></div><div class="lb">${md(label)}</div></div>` : '';
   const rbody = st==='receipt' ? `<div class="rh"><b>MARKETING 4U</b>${esc(spec.section||'NOTES FOR SHOP OWNERS')} · ${esc(LBL[spec.template]||'')}</div>${body}<div class="rf">THANK YOU · COME AGAIN<i></i></div>` : body;
   const ghost = st==='bold' ? `<div class="ghost">${esc(spec.ghost || spec.number || (spec.template==='mythfact'||spec.template==='versus'?'?':spec.template==='quote'?'“':'!'))}</div>` : '';
   return `<!doctype html><html><head><meta charset="utf-8"><style>
