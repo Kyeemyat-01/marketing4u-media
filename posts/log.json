@@ -671,5 +671,110 @@
    "publisher": "Sprout Social (Mahnoor Sheikh, Jul 2026)",
    "url": "https://sproutsocial.com/insights/facebook-analytics-small-business/"
   }
+ },
+ {
+  "date": "2026-12-07",
+  "timeMMT": "19:20",
+  "format": "book / talk idea",
+  "template": "tip",
+  "style": "glass",
+  "theme": "lemon",
+  "size": "portrait",
+  "topic": "book idea: Triggers — link your business to an everyday cue customers meet often (Jonah Berger, Contagious)",
+  "firstLine": "ဆိုင်ကောင်းတိုင်း လူပြောများတာ မဟုတ်ဘူး။ လူတွေ သတိရလွယ်တဲ့ ဆိုင်ကို ပိုပြောကြတာ။",
+  "blogLink": false,
+  "followCta": false,
+  "image": "2026-12/2026-12-07-triggers-berger.jpg",
+  "metricoolUuid": "4434910021148954535",
+  "status": "scheduled",
+  "source": {
+   "title": "Contagious: Why Things Catch On (Jonah Berger, 2013) — via Knowledge at Wharton interview",
+   "publisher": "Jonah Berger (book) / Knowledge at Wharton",
+   "url": "https://knowledge.wharton.upenn.edu/article/contagious-jonah-berger-on-why-things-catch-on/"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "timeMMT": "12:30",
+  "format": "self-check",
+  "template": "checklist",
+  "style": "receipt",
+  "theme": "navy",
+  "size": "portrait",
+  "topic": "marketing fundamentals: the customer funnel — find the stage where customers drop off (aware → interested → buy → return)",
+  "firstLine": "Post တွေ ပုံမှန်တင်၊ Boost လည်း လုပ်၊ ဒါပေမဲ့ ရောင်းအား မတက်ဘူး — ဒီလို ဖြစ်နေရင် ပြဿနာက \"လူမသိလို့\" မဟုတ်ဘဲ တခြား အဆင့် တစ်ခုမှာ ဖြစ်နေတာ ဖြစ်နိုင်တယ်။",
+  "blogLink": false,
+  "followCta": false,
+  "image": "2026-12/2026-12-08-funnel-check.jpg",
+  "metricoolUuid": "4566899056072934721",
+  "status": "scheduled",
+  "source": {
+   "title": "How conversion funnels create a better customer journey [+ tips to optimize yours] (Océane Li, updated Aug 2026)",
+   "publisher": "HubSpot",
+   "url": "https://blog.hubspot.com/marketing/conversion-funnel"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "timeMMT": "19:45",
+  "format": "how-to steps",
+  "template": "statement+steps",
+  "style": "split",
+  "theme": "orange",
+  "size": "portrait",
+  "topic": "seasonal campaign: plan the year-end / New Year campaign backwards from the date (4-step countdown)",
+  "firstLine": "ပွဲတော် Promotion တွေမှာ အများဆုံး ဖြစ်တတ်တာက ပွဲနေ့ရောက်မှ \"ဘာလုပ်ရင် ကောင်းမလဲ\" စဉ်းစားတာပါ။ အဲ့ဒီ အချိန်ဆို Customer တွေက တခြားဆိုင်မှာ ဝယ်ပြီးသွားကြပြီ။",
+  "blogLink": false,
+  "followCta": true,
+  "image": "2026-12/2026-12-10-year-end-plan-1.jpg",
+  "images": [
+   "2026-12/2026-12-10-year-end-plan-1.jpg",
+   "2026-12/2026-12-10-year-end-plan-2.jpg"
+  ],
+  "metricoolUuid": "8348702747579597906",
+  "status": "scheduled",
+  "source": {
+   "title": "Myanmar to have 34 public holidays in 2027 (dates check: New Year 1 Jan)",
+   "publisher": "The Star (Oct 31, 2026)",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/31/myanmar-to-have-34-public-holidays-in-2027-including-nine-day-thingyan-break"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "timeMMT": "12:15",
+  "format": "before → after",
+  "template": "beforeafter",
+  "style": "classic",
+  "theme": "cream",
+  "size": "portrait",
+  "topic": "brand building (online): packaging & unboxing as a low-cost brand touchpoint — sticker, named thank-you card, return code",
+  "firstLine": "Online က ဝယ်တဲ့ Customer တစ်ယောက်အတွက် ကိုယ့်ဆိုင်ကို လက်နဲ့ ပထမဆုံး ထိတွေ့ရတဲ့ အခိုက်က ပါဆယ် ဖွင့်တဲ့ အချိန်ပါ။",
+  "blogLink": false,
+  "followCta": false,
+  "image": "2026-12/2026-12-11-packaging-brand.jpg",
+  "metricoolUuid": "8561258740891665662",
+  "status": "scheduled",
+  "source": {
+   "title": "6 Unboxing Experience Ideas and Examples To Try (2027) (Michael Keenan, updated Nov 2026)",
+   "publisher": "Shopify blog",
+   "url": "https://www.shopify.com/blog/16991592-how-to-create-a-memorable-and-shareable-unboxing-experience-for-your-brand"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "timeMMT": "19:05",
+  "format": "this or that",
+  "template": "versus",
+  "style": "glass",
+  "theme": "ocean",
+  "size": "square",
+  "topic": "community & loyalty (offline-first): Facebook Page only vs Page + Viber/Telegram group for regular customers",
+  "firstLine": "Facebook Page မှာ Follower ၁,၀၀၀ ရှိတာနဲ့ Post တစ်ခုကို လူ ၁,၀၀၀ မြင်တာ မတူပါဘူး။",
+  "blogLink": false,
+  "followCta": false,
+  "image": "2026-12/2026-12-13-regulars-group.jpg",
+  "metricoolUuid": "-437311139242621105",
+  "status": "scheduled",
+  "source": null
  }
 ]
