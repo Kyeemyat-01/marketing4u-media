@@ -1,20 +1,20 @@
 {
  "note": "Active design set for posts. The weekly run reads this; see PLAYBOOK 'Design refresh every 2 weeks'.",
- "activeSince": "2026-11-21",
- "nextRefreshOnOrAfter": "2026-12-05",
+ "activeSince": "2026-12-05",
+ "nextRefreshOnOrAfter": "2026-12-19",
  "activeStyles": [
-  "card",
-  "editorial",
-  "marker",
-  "bold"
+  "split",
+  "receipt",
+  "glass",
+  "classic"
  ],
  "activeThemes": [
-  "forest",
-  "plum",
-  "charcoal",
-  "sky",
-  "mint",
-  "sand"
+  "ocean",
+  "lemon",
+  "navy",
+  "orange",
+  "cream",
+  "white"
  ],
  "history": [
   {
@@ -45,6 +45,24 @@
     "mint",
     "sand"
    ]
+  },
+  {
+   "since": "2026-12-05",
+   "styles": [
+    "split",
+    "receipt",
+    "glass",
+    "classic"
+   ],
+   "themes": [
+    "ocean",
+    "lemon",
+    "navy",
+    "orange",
+    "cream",
+    "white"
+   ],
+   "note": "Only classic was inactive last fortnight, so a third new style (glass) was built to fill the 4th slot."
   }
  ]
 }

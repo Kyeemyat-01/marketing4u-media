@@ -19,11 +19,13 @@ spaces, so put a space between Burmese phrases (as normal writing does). Avoid e
 inside images except ✅ ❌ 👇.
 
 Themes: `navy` (dark), `orange`, `cream` (light warm), `white` (light cool), plus `forest`,
-`plum`, `charcoal` (dark) and `sky`, `mint`, `sand` (light).
+`plum`, `charcoal`, `ocean` (dark) and `sky`, `mint`, `sand`, `lemon` (light).
 
 Styles (`style` field, default `classic`): `card`, `editorial` (optional `section` header
 text), `marker`, `bold` (optional `ghost` = big faded character, defaults to `number`,
-`?` or `!`). Any template works with any style.
+`?` or `!`), `split` (accent band on top with a big label; `section` overrides the label,
+`bandNote` = small text top-right), `receipt` (torn-paper till receipt; `section` = header
+line, uses the Space Mono font), `glass` (gradient mesh + frosted card). Any template works with any style.
 
 | template | fields |
 |---|---|

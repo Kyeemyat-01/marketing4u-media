@@ -101,6 +101,9 @@ Styles built so far (code: the `STY` map in `tools/render.js`):
 | `marker` | graph-paper background, hard-shadow boxes, highlighter marks | mythfact, beforeafter, checklist, versus |
 | `bold` | big faded `ghost` character behind (a number, `?` or `!`), side bar | statement, tip (set `ghost` = tip number), quote |
 | `classic` | the original look | anything |
+| `split` | solid accent block across the top with a big English label (`section` overrides it; optional `bandNote`), content below | tip, steps, chat, versus, checklist |
+| `receipt` | white till receipt with zigzag torn edges, mono header/footer and barcode, dashed separators (`section` = header line) | checklist, mythfact, beforeafter, steps |
+| `glass` | soft gradient-mesh background with a frosted glass card | quote, statement, steps, mythfact |
 
 Themes are in `THEMES` in `tools/render.js`. Light themes suit `editorial`/`marker`, dark
 ones suit `bold`, `card` works with all.
