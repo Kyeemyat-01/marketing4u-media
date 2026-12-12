@@ -776,5 +776,89 @@
   "metricoolUuid": "-437311139242621105",
   "status": "scheduled",
   "source": null
+ },
+ {
+  "date": "2026-12-14",
+  "timeMMT": "12:20",
+  "format": "myth vs fact",
+  "template": "mythfact",
+  "style": "receipt",
+  "theme": "lemon",
+  "size": "portrait",
+  "topic": "offline growth: in-store sampling / tasting to introduce a new product (small, timed, measured)",
+  "firstLine": "ပစ္စည်းအသစ် တစ်ခု ဆိုင်ထဲ ရောက်လာတိုင်း Customer အများစုက စိတ်ဝင်စားပေမဲ့ မဝယ်ရဲသေးဘူး — \"မကောင်းရင် ပိုက်ဆံ အလကား ကုန်မှာပေါ့\" လို့ တွေးနေကြတာ။",
+  "blogLink": false,
+  "followCta": false,
+  "image": "2026-12/2026-12-14-free-taste.jpg",
+  "metricoolUuid": "3166591974780127301",
+  "status": "scheduled",
+  "source": {
+   "title": "The Science of Product Sampling Marketing (& How to Use it For Business) (Aliza Mayer, updated Jul 2025)",
+   "publisher": "HubSpot",
+   "url": "https://blog.hubspot.com/marketing/sampling-marketing"
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "timeMMT": "19:50",
+  "format": "book / talk idea",
+  "template": "note",
+  "style": "glass",
+  "theme": "navy",
+  "size": "square",
+  "topic": "talk idea: perceived value — improve how the experience feels, not only the product (Rory Sutherland, TED 2009; waiting-time examples)",
+  "firstLine": "လူတွေက ပစ္စည်းကို ဝယ်တာ မှန်ပေမဲ့ တကယ်တမ်း ပိုက်ဆံ ပေးနေတာက ခံစားချက်အတွက်ပါ ပါတယ်။",
+  "blogLink": false,
+  "followCta": false,
+  "image": "2026-12/2026-12-16-perceived-value.jpg",
+  "metricoolUuid": "-3687124725648700939",
+  "status": "scheduled",
+  "source": {
+   "title": "Life lessons from an ad man (Rory Sutherland, TEDGlobal 2009) — via NPR TED Radio Hour transcript",
+   "publisher": "Rory Sutherland (TED talk)",
+   "url": "https://www.ted.com/talks/rory_sutherland_life_lessons_from_an_ad_man"
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "timeMMT": "12:05",
+  "format": "how-to steps",
+  "template": "steps+beforeafter",
+  "style": "split",
+  "theme": "white",
+  "size": "portrait",
+  "topic": "content (online): turn the most-asked inbox questions into one post each, then pin / reuse the link",
+  "firstLine": "တစ်နေ့ကို \"ဈေးဘယ်လောက်လဲ\"၊ \"ပို့ခ ဘယ်လောက်လဲ\"၊ \"Size ဘယ်လို ရွေးရမလဲ\" ကို ဆယ်ခါလောက် ပြန်ဖြေနေရရင် — အဲ့ဒီ မေးခွန်းတွေက ကိုယ့်အတွက် အဆင်သင့် Content စာရင်း ဖြစ်နေပြီ။",
+  "blogLink": false,
+  "followCta": false,
+  "image": "2026-12/2026-12-18-faq-to-posts-1.jpg",
+  "metricoolUuid": "5915471998169006133",
+  "status": "scheduled",
+  "source": {
+   "title": "40 social media post ideas when you're fresh out of inspiration (Chloe West, Dec 2025)",
+   "publisher": "Hootsuite",
+   "url": "https://blog.hootsuite.com/content-idea-cheat-sheet/"
+  }
+ },
+ {
+  "date": "2026-12-19",
+  "timeMMT": "20:25",
+  "format": "one-line truth",
+  "template": "statement",
+  "style": "classic",
+  "theme": "orange",
+  "size": "portrait",
+  "topic": "measuring: ask every new customer 'how did you hear about us?' and tally sources monthly (online & offline)",
+  "firstLine": "Boost လည်း လုပ်တယ်၊ ဆိုင်းဘုတ် အသစ်လည်း တပ်တယ်၊ Viber အုပ်စုမှာလည်း ပို့တယ် — ဒါပေမဲ့ Customer အသစ်တွေ ဘယ်ကနေ လာလဲ မေးလိုက်ရင် ဆိုင်ရှင် အများစု \"မသိဘူး\" ဖြစ်နေတတ်တယ်။",
+  "blogLink": false,
+  "followCta": true,
+  "image": "2026-12/2026-12-19-how-did-you-hear.jpg",
+  "metricoolUuid": "6987677507174682545",
+  "status": "scheduled",
+  "source": {
+   "title": "'How Did You Hear About Us' Survey Options: All-In-One Guide [+ Examples] (Clint Fontanella, updated Feb 2025)",
+   "publisher": "HubSpot",
+   "url": "https://blog.hubspot.com/service/how-did-you-hear-about-us"
+  }
  }
 ]
