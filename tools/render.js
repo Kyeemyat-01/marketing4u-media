@@ -169,7 +169,7 @@ function page(spec){
       em{color:${chalkHi};background:none}
       .chip{background:none;color:${chalk};border:3px solid ${chalk};transform:rotate(-1.5deg);border-radius:12px 20px 10px 18px}.chip em{color:${chalkHi}}
       .ck,.opt,.box{background:rgba(255,255,255,.035);border:3px dashed rgba(244,241,230,.55);border-radius:16px 26px 14px 24px}
-      .box.bad{border-color:#FFA69B;background:rgba(255,166,155,.07)}.box.good{border-color:#9BE7C4;background:rgba(155,231,196,.07)}.bad .lab{color:#FFA69B}.good .lab{color:#9BE7C4}
+      .box.bad,.box.good{border:3px dashed}.box.bad{border-color:#FFA69B;background:rgba(255,166,155,.07)}.box.good{border-color:#9BE7C4;background:rgba(155,231,196,.07)}.bad .lab{color:#FFA69B}.good .lab{color:#9BE7C4}
       .num,.ab,.sn{background:none;color:${chalkHi};border:3px solid ${chalkHi}}.cb{border-color:${chalk}}.arrow,.qm{color:${chalkHi}}
       .them{background:none;border:3px dashed rgba(244,241,230,.55)}.me{background:rgba(255,255,255,.13);color:${chalk}}.me em{color:${chalkHi};text-decoration:none}
       .brand{color:rgba(244,241,230,.7);left:${sq?64:66}px;bottom:${sq?30:36}px}.brand b{color:${chalkHi}}.deco{display:none}`,
