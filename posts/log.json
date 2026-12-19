@@ -860,5 +860,106 @@
    "publisher": "HubSpot",
    "url": "https://blog.hubspot.com/service/how-did-you-hear-about-us"
   }
+ },
+ {
+  "date": "2026-12-21",
+  "timeMMT": "12:40",
+  "format": "single tip",
+  "template": "tip",
+  "style": "editorial",
+  "theme": "sand",
+  "size": "portrait",
+  "topic": "marketing fundamentals (offline-first): pricing as positioning — good/better/best three-tier menu (salon example)",
+  "firstLine": "ဈေးနှုန်း တစ်မျိုးတည်းပဲ ထားတဲ့ ဆိုင်မှာ Customer ရှေ့မှာ ရွေးစရာ နှစ်ခုပဲ ရှိတယ် — ဝယ်မယ်၊ ဒါမှမဟုတ် မဝယ်ဘူး။",
+  "blogLink": false,
+  "followCta": false,
+  "image": "2026-12/2026-12-21-good-better-best-pricing.jpg",
+  "metricoolUuid": "8841661148888515462",
+  "status": "scheduled",
+  "source": {
+   "title": "What Is Tiered Pricing? Models and Examples (2027) (Emily Shwake, updated by Alex Lisboa, Dec 2026)",
+   "publisher": "Shopify blog",
+   "url": "https://www.shopify.com/za/blog/tiered-pricing-strategy"
+  }
+ },
+ {
+  "date": "2026-12-22",
+  "timeMMT": "20:05",
+  "format": "before → after",
+  "template": "beforeafter",
+  "style": "folder",
+  "theme": "berry",
+  "size": "portrait",
+  "topic": "brand building: rewrite the Page intro as a brand story — problem → solution → proof (kids' clothing shop example)",
+  "firstLine": "\"အရည်အသွေးကောင်း၊ ဈေးနှုန်းသင့်တင့်\" — ဒီစာကြောင်းကို Page ဘယ်နှစ်ခုမှာ တွေ့ဖူးပြီလဲ။",
+  "blogLink": false,
+  "followCta": true,
+  "image": "2026-12/2026-12-22-brand-story-intro.jpg",
+  "metricoolUuid": "4771688758621390531",
+  "status": "scheduled",
+  "source": {
+   "title": "How to tell a compelling brand story (guide + examples) (Océane Li, updated Sep 2026)",
+   "publisher": "HubSpot",
+   "url": "https://blog.hubspot.com/marketing/brand-story"
+  }
+ },
+ {
+  "date": "2026-12-24",
+  "timeMMT": "12:15",
+  "format": "book / talk idea",
+  "template": "mythfact",
+  "style": "chalk",
+  "theme": "charcoal",
+  "size": "square",
+  "topic": "book idea: Law of Focus — own one word in the customer's mind (Ries & Trout, 22 Immutable Laws; tea shop example)",
+  "firstLine": "လက်ဖက်ရည်ဆိုင်တွေ စီတန်းနေတဲ့ လမ်းတစ်လမ်းမှာ လူတွေ \"ဟိုဆိုင်\" လို့ ညွှန်းပေးတဲ့ ဆိုင်က များသောအားဖြင့် အကုန်ရတဲ့ ဆိုင် မဟုတ်ဘူး — တစ်ခုခုနဲ့ နာမည်ကြီးတဲ့ ဆိုင်ပါ။",
+  "blogLink": false,
+  "followCta": false,
+  "image": "2026-12/2026-12-24-own-one-word.jpg",
+  "metricoolUuid": "-8856169434547008280",
+  "status": "scheduled",
+  "source": {
+   "title": "The 22 Immutable Laws of Marketing (Al Ries & Jack Trout, 1993) — Law #5 Law of Focus, via Shortform and Eric Sink notes",
+   "publisher": "Al Ries & Jack Trout (book)",
+   "url": "https://www.shortform.com/blog/law-of-focus/"
+  }
+ },
+ {
+  "date": "2026-12-25",
+  "timeMMT": "19:35",
+  "format": "how-to steps",
+  "template": "statement+steps",
+  "style": "marker",
+  "theme": "sky",
+  "size": "portrait",
+  "topic": "growth (online): working with a nano/micro local creator — fit, outreach, written brief, unique code (2-image set)",
+  "firstLine": "Follower အများကြီးရှိတဲ့ လူကို ပိုက်ဆံ အများကြီးပေးပြီး Post တင်ခိုင်းလိုက်တယ် — Like တွေ တက်လာပေမဲ့ Order ဖြစ်တာ နည်းနည်းလေးပဲ။ ဆိုင်ပိုင်ရှင် တော်တော်များများ ကြုံဖူးတဲ့ အဖြစ်ပါ။",
+  "blogLink": false,
+  "followCta": false,
+  "image": "2026-12/2026-12-25-micro-creator-1.jpg, 2026-12/2026-12-25-micro-creator-2.jpg",
+  "metricoolUuid": "-873643419514680688",
+  "status": "scheduled",
+  "source": {
+   "title": "Influencer Marketing for Small Business: 2026 Guide (Sydney Mondry, Jul 2026)",
+   "publisher": "Shopify blog",
+   "url": "https://www.shopify.com/blog/influencer-marketing-small-business"
+  }
+ },
+ {
+  "date": "2026-12-27",
+  "timeMMT": "12:50",
+  "format": "this or that",
+  "template": "versus",
+  "style": "folder",
+  "theme": "peach",
+  "size": "portrait",
+  "topic": "measuring (online): judge Boost by cost per order, not cost per message (worked example + blog pointer)",
+  "firstLine": "Boost ပြီးတိုင်း \"Message ဘယ်နှစ်စောင် ဝင်လဲ\" ကိုပဲ ကြည့်တတ်ကြတယ်။ ဒါပေမဲ့ Message များတိုင်း ရောင်းအား များတာ မဟုတ်ဘူး။",
+  "blogLink": true,
+  "followCta": false,
+  "image": "2026-12/2026-12-27-boost-cost-per-order.jpg",
+  "metricoolUuid": "-7186233027412144427",
+  "status": "scheduled",
+  "source": null
  }
 ]
