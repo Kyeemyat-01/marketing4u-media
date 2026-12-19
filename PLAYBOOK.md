@@ -104,6 +104,8 @@ Styles built so far (code: the `STY` map in `tools/render.js`):
 | `split` | solid accent block across the top with a big English label (`section` overrides it; optional `bandNote`), content below | tip, steps, chat, versus, checklist |
 | `receipt` | white till receipt with zigzag torn edges, mono header/footer and barcode, dashed separators (`section` = header line) | checklist, mythfact, beforeafter, steps |
 | `glass` | soft gradient-mesh background with a frosted glass card | quote, statement, steps, mythfact |
+| `chalk` | chalkboard in a wooden frame, chalk-white text, dashed chalk boxes, chalk-yellow highlights (light themes get a green-slate board) | tip, checklist, mythfact, beforeafter, chat |
+| `folder` | tabbed file folder on a striped desk: label tab (template label or `section`), paper clip, accent sheet peeking out behind | steps, versus, mythfact, quote, checklist |
 
 Themes are in `THEMES` in `tools/render.js`. Light themes suit `editorial`/`marker`, dark
 ones suit `bold`, `card` works with all.

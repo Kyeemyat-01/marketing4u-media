@@ -1,20 +1,20 @@
 {
  "note": "Active design set for posts. The weekly run reads this; see PLAYBOOK 'Design refresh every 2 weeks'.",
- "activeSince": "2026-12-05",
- "nextRefreshOnOrAfter": "2026-12-19",
+ "activeSince": "2026-12-19",
+ "nextRefreshOnOrAfter": "2027-01-02",
  "activeStyles": [
-  "split",
-  "receipt",
-  "glass",
-  "classic"
+  "chalk",
+  "folder",
+  "editorial",
+  "marker"
  ],
  "activeThemes": [
-  "ocean",
-  "lemon",
-  "navy",
-  "orange",
-  "cream",
-  "white"
+  "berry",
+  "peach",
+  "forest",
+  "sky",
+  "sand",
+  "charcoal"
  ],
  "history": [
   {
@@ -63,6 +63,24 @@
     "white"
    ],
    "note": "Only classic was inactive last fortnight, so a third new style (glass) was built to fill the 4th slot."
+  },
+  {
+   "since": "2026-12-19",
+   "styles": [
+    "chalk",
+    "folder",
+    "editorial",
+    "marker"
+   ],
+   "themes": [
+    "berry",
+    "peach",
+    "forest",
+    "sky",
+    "sand",
+    "charcoal"
+   ],
+   "note": "New styles: chalk (chalkboard in wooden frame), folder (tabbed file folder with paper clip). New themes: berry (dark wine + mint), peach (light peach + teal)."
   }
  ]
 }

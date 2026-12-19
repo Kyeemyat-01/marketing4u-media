@@ -19,6 +19,8 @@ const THEMES = {
   ocean:  { bg:'#0B3443', bg2:'#0F4C5C', panel:'rgba(255,255,255,.08)', line:'rgba(255,255,255,.16)', text:'#FFFFFF', body:'#D2E7EC', muted:'#93BCC6', accent:'#FFB703', onAccent:'#0B3443', bad:'#FFA69B', good:'#8FE3C9', badBg:'rgba(255,120,100,.13)', goodBg:'rgba(120,230,190,.12)' },
   lemon:  { bg:'#FFF6CC', bg2:'#FFEC99', panel:'#FFFFFF', line:'rgba(43,35,0,.14)', text:'#2B2300', body:'#4A3F10', muted:'#7D7140', accent:'#E4572E', onAccent:'#FFFFFF', bad:'#C8321F', good:'#2F7A4B', badBg:'#FDE3DA', goodBg:'#DFF1DF' },
   white:  { bg:'#F4F6FB', bg2:'#E8EDF7', panel:'#FFFFFF', line:'rgba(14,27,61,.10)', text:'#0E1B3D', body:'#2C3655', muted:'#7A8199', accent:'#0E1B3D', onAccent:'#FFFFFF', bad:'#C8321F', good:'#11845B', badBg:'#FDE8E5', goodBg:'#E1F5EC', hi:'#FF7A1A' },
+  berry:  { bg:'#3D0C24', bg2:'#521335', panel:'rgba(255,255,255,.08)', line:'rgba(255,255,255,.16)', text:'#FFFFFF', body:'#F0D9E3', muted:'#C9A0B3', accent:'#5EE6C1', onAccent:'#3D0C24', bad:'#FFA69B', good:'#8FF0D2', badBg:'rgba(255,120,100,.14)', goodBg:'rgba(94,230,193,.12)' },
+  peach:  { bg:'#FFE9DD', bg2:'#FFD9C4', panel:'#FFFFFF', line:'rgba(60,20,10,.12)', text:'#3A1610', body:'#5A2E24', muted:'#93695C', accent:'#0F766E', onAccent:'#FFFFFF', bad:'#C8321F', good:'#0F766E', badBg:'#FBE0DA', goodBg:'#D8F0EC' },
 };
 const SIZES = { portrait:[1080,1350], square:[1080,1080] };
 
@@ -85,10 +87,13 @@ function page(spec){
   const hi = th.hi || th.accent;
   const body = (T[spec.template]||T.statement)(spec);
   const st = spec.style || 'classic'; const sq = spec.size==='square';
-  const light = ['cream','white','sky','mint','sand','lemon'].includes(spec.theme);
+  const light = ['cream','white','sky','mint','sand','lemon','peach'].includes(spec.theme);
   const LBL = {statement:'ONE TRUTH',tip:'TIP',beforeafter:'BEFORE → AFTER',checklist:'SELF-CHECK',mythfact:'MYTH vs FACT',quote:'BIG IDEA',versus:'A or B ?',chat:'REPLY SCRIPT',steps:'HOW-TO',note:'NOTE'};
   const label = spec.section || LBL[spec.template] || 'MARKETING';
   const ink='#1E1E1E';
+  const board = light ? '#2E3D36' : th.bg, chalkHi = light ? '#FFE27A' : hi, chalk='#F4F1E6';
+  const noise = `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")`;
+  const face = light ? '#FFFFFF' : th.bg2;
   const STY = {
     classic: '',
     // content sits on a raised card over a dotted accent background
@@ -157,11 +162,34 @@ function page(spec){
       .box.bad{background:${th.badBg}}.box.good{background:${th.goodBg}}
       .chip{background:${light?'rgba(255,255,255,.85)':'rgba(255,255,255,.14)'};color:${th.text};border:1.5px solid ${light?'#fff':'rgba(255,255,255,.3)'}}.chip em{color:${hi}}
       .brand{color:${th.text};opacity:.8;left:${sq?70:70}px}.deco{display:none}`,
+    // chalkboard in a wooden frame: chalk-white text, dashed chalk boxes, chalk-yellow highlights
+    chalk: `#r{background:${board};background-image:${noise},radial-gradient(ellipse at 25% 18%,rgba(255,255,255,.09),transparent 55%),radial-gradient(ellipse at 80% 88%,rgba(255,255,255,.06),transparent 50%);border:${sq?30:34}px solid #8B5A33;box-shadow:inset 0 0 0 6px #6A4024,inset 0 0 90px rgba(0,0,0,.45);color:${chalk};padding:${sq?'58px 64px 96px':'78px 66px 116px'}}
+      #r:after{content:'';position:absolute;right:${sq?70:76}px;bottom:${sq?30:36}px;width:120px;height:20px;border-radius:6px;background:#F7F4EA;box-shadow:0 3px 0 rgba(0,0,0,.25);transform:rotate(-4deg)}
+      .h,.p,.p.strong,.bub{color:${chalk};text-shadow:0 0 2px rgba(255,255,255,.28)}.p{color:#DCD9CD}.p.muted,.lab{color:rgba(244,241,230,.62)}
+      em{color:${chalkHi};background:none}
+      .chip{background:none;color:${chalk};border:3px solid ${chalk};transform:rotate(-1.5deg);border-radius:12px 20px 10px 18px}.chip em{color:${chalkHi}}
+      .ck,.opt,.box{background:rgba(255,255,255,.035);border:3px dashed rgba(244,241,230,.55);border-radius:16px 26px 14px 24px}
+      .box.bad{border-color:#FFA69B;background:rgba(255,166,155,.07)}.box.good{border-color:#9BE7C4;background:rgba(155,231,196,.07)}.bad .lab{color:#FFA69B}.good .lab{color:#9BE7C4}
+      .num,.ab,.sn{background:none;color:${chalkHi};border:3px solid ${chalkHi}}.cb{border-color:${chalk}}.arrow,.qm{color:${chalkHi}}
+      .them{background:none;border:3px dashed rgba(244,241,230,.55)}.me{background:rgba(255,255,255,.13);color:${chalk}}.me em{color:${chalkHi};text-decoration:none}
+      .brand{color:rgba(244,241,230,.7);left:${sq?64:66}px;bottom:${sq?30:36}px}.brand b{color:${chalkHi}}.deco{display:none}`,
+    // tabbed file folder: folder face with a label tab and paper clip, an accent sheet peeking out behind
+    folder: `#r{background:${light?th.bg2:th.bg};background-image:${light?'':'linear-gradient(rgba(0,0,0,.28),rgba(0,0,0,.28)),'}repeating-linear-gradient(45deg,${th.line} 0 2px,transparent 2px 22px);padding:${sq?'150px 74px 112px':'184px 68px 132px'}}
+      .sheet{position:absolute;left:${sq?96:90}px;right:${sq?58:52}px;top:${sq?118:150}px;bottom:${sq?96:116}px;background:${th.accent};border-radius:26px;transform:rotate(2.4deg);box-shadow:0 10px 30px rgba(0,0,0,.15)}
+      .tab{position:absolute;z-index:2;left:${sq?74:68}px;top:${sq?92:126}px;height:62px;padding:0 42px;background:${face};border-radius:26px 26px 0 0;font-family:AB,NSM;font-size:26px;letter-spacing:.07em;color:${hi};display:flex;align-items:center;max-width:70%;overflow:hidden;white-space:nowrap}
+      .c{position:relative;background:${face};border-radius:0 30px 30px 30px;padding:${sq?'50px 56px':'62px 58px'};box-shadow:0 26px 56px rgba(0,0,0,${light?'.14':'.40'})}
+      .c:before{content:'';position:absolute;right:54px;top:-26px;width:30px;height:104px;border:7px solid ${light?'#9AA3B0':'#C9CED8'};border-radius:18px}
+      .ck,.opt,.box,.them{background:${light?th.bg:th.panel};border-radius:16px}
+      .box.bad{background:${th.badBg}}.box.good{background:${th.goodBg}}
+      .chip{border-radius:8px}.num,.ab,.sn{border-radius:12px}
+      .paper{transform:rotate(.6deg)}
+      .brand{color:${light?th.muted:th.body};left:${sq?74:68}px}.deco{display:none}`,
   };
   const extra = (STY[st]||'') ;
   const mast = st==='editorial' ? `<div class="mast">Marketing 4U<span>${esc(spec.section||'BUSINESS GROWTH NOTES')}</span></div>` : '';
   const band = st==='split' ? `<div class="band"><div class="tp"><span>${esc(spec.bandNote||'')}</span></div><div class="lb">${md(label)}</div></div>` : '';
   const rbody = st==='receipt' ? `<div class="rh"><b>MARKETING 4U</b>${esc(spec.section||'NOTES FOR SHOP OWNERS')} · ${esc(LBL[spec.template]||'')}</div>${body}<div class="rf">THANK YOU · COME AGAIN<i></i></div>` : body;
+  const folder = st==='folder' ? `<div class="sheet"></div><div class="tab">${esc(label)}</div>` : '';
   const ghost = st==='bold' ? `<div class="ghost">${esc(spec.ghost || spec.number || (spec.template==='mythfact'||spec.template==='versus'?'?':spec.template==='quote'?'“':'!'))}</div>` : '';
   return `<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:NSM;font-weight:400;src:url(${f('noto-sans-myanmar-myanmar-400-normal.woff2')})}
@@ -211,7 +239,7 @@ em{font-style:normal;color:${hi}}
 .brand{position:absolute;left:${spec.size==='square'?84:90}px;bottom:${spec.size==='square'?48:56}px;font-family:AB;font-size:30px;color:${th.muted}}.brand b{color:${hi};font-weight:400}
 .deco{position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;border:60px solid ${hi};opacity:.08}
 ${extra}
-</style></head><body><div id="r">${ghost}${mast}${spec.deco===false?'':'<div class="deco"></div>'}${band}<div class="c">${rbody}</div><div class="brand">Marketing <b>4U</b></div></div>
+</style></head><body><div id="r">${ghost}${mast}${folder}${spec.deco===false?'':'<div class="deco"></div>'}${band}<div class="c">${rbody}</div><div class="brand">Marketing <b>4U</b></div></div>
 <script>
 const c=document.querySelector('.c');let s=38;
 function over(){const r=c.getBoundingClientRect(),cs=getComputedStyle(c),k=[...c.children];if(!k.length)return false;
