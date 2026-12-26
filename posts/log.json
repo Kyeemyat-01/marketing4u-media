@@ -961,5 +961,89 @@
   "metricoolUuid": "-7186233027412144427",
   "status": "scheduled",
   "source": null
+ },
+ {
+  "date": "2026-12-28",
+  "timeMMT": "19:50",
+  "format": "self-check",
+  "template": "checklist",
+  "style": "chalk",
+  "theme": "forest",
+  "size": "portrait",
+  "topic": "offline brand/local marketing: shopfront signboard 5-second check — readable name, what you sell, contrast, not blocked, visible at night",
+  "firstLine": "ဆိုင်ရှေ့က ဖြတ်လျှောက်သွားတဲ့ လူတစ်ယောက်က ကိုယ့်ဆိုင်းဘုတ်ကို ကြည့်ပေးမယ့် အချိန်က စက္ကန့် အနည်းငယ်ပဲ ရှိတယ်။ အဲ့ဒီ စက္ကန့်လေးအတွင်း \"ဒါ ဘာဆိုင်လဲ\" ဆိုတာ မသိလိုက်ရင် သူ ဆက်လျှောက်သွားပြီ။",
+  "blogLink": false,
+  "followCta": false,
+  "image": "2026-12/2026-12-28-shop-sign-5-seconds.jpg",
+  "metricoolUuid": "-7339173932859896327",
+  "status": "scheduled",
+  "source": {
+   "title": "Retail Signage: Types, Design Tips, and Examples (2026) (Michael Keenan, updated Nov 2026)",
+   "publisher": "Shopify blog",
+   "url": "https://www.shopify.com/blog/retail-signage"
+  }
+ },
+ {
+  "date": "2026-12-30",
+  "timeMMT": "12:25",
+  "format": "myth vs fact",
+  "template": "mythfact",
+  "style": "marker",
+  "theme": "sand",
+  "size": "square",
+  "topic": "content (online): reposting other Pages' viral content vs original content — Meta reduces distribution for repeated unoriginal reposts",
+  "firstLine": "တခြား Page တွေက Like အများကြီးရတဲ့ Post တွေကို ကူးယူ တင်ကြည့်ဖူးလား။ ခဏလေး လူမြင်များသွားသလို ထင်ရပေမဲ့ ရေရှည်မှာ ကိုယ့် Page ကို ထိခိုက်နိုင်ပါတယ်။",
+  "blogLink": false,
+  "followCta": false,
+  "image": "2026-12/2026-12-30-original-content.jpg",
+  "metricoolUuid": "5959426240450480363",
+  "status": "scheduled",
+  "source": {
+   "title": "Combating unoriginal content to protect and elevate creators on Facebook (Jul 14, 2025)",
+   "publisher": "Meta (Facebook Creators blog)",
+   "url": "https://creators.facebook.com/blog/combating-unoriginal-content"
+  }
+ },
+ {
+  "date": "2026-12-31",
+  "timeMMT": "19:15",
+  "format": "single tip",
+  "template": "tip",
+  "style": "editorial",
+  "theme": "sky",
+  "size": "portrait",
+  "topic": "loyalty (online & offline): year-end personal thank-you to regular customers — by name, a shared memory, no sales pitch",
+  "firstLine": "နှစ်ကုန်ခါနီးဆို ဆိုင်တိုင်းလိုလို \"နှစ်သစ် Promotion\" စာတွေ ပို့ကြတယ်။ ဒါကြောင့်ပဲ ဘာမှ ရောင်းဖို့ မပါဘဲ \"ကျေးဇူးတင်ပါတယ်\" ဆိုတဲ့ စာ တစ်စောင်က ပိုပြီး ထင်ထင်ရှားရှား ဖြစ်သွားတတ်တယ်။",
+  "blogLink": false,
+  "followCta": false,
+  "image": "2026-12/2026-12-31-thank-you-regulars.jpg",
+  "metricoolUuid": "-4201332111002681143",
+  "status": "scheduled",
+  "source": {
+   "title": "Customer Appreciation Ideas, Gifts, & More for Driving Customer Loyalty (Swetha Amaresan, updated Feb 2025)",
+   "publisher": "HubSpot",
+   "url": "https://blog.hubspot.com/service/customer-appreciation"
+  }
+ },
+ {
+  "date": "2027-01-02",
+  "timeMMT": "12:05",
+  "format": "book / talk idea",
+  "template": "statement+steps",
+  "style": "folder",
+  "theme": "berry",
+  "size": "portrait",
+  "topic": "book idea: plan the year on one page — 9 squares in before/during/after (Allan Dib, The 1-Page Marketing Plan; salon example; 2-image set)",
+  "firstLine": "နှစ်သစ်ရောက်ပြီဆို Marketing အစီအစဉ် လုပ်မယ် လို့ စိတ်ကူးကြတယ်။ ဒါပေမဲ့ စာရွက် အများကြီး၊ Plan အရှည်ကြီး ဆိုတာနဲ့ ဇန်နဝါရီ ကုန်တာနဲ့ ဘယ်သူမှ ပြန်မကြည့်တော့ဘူး။",
+  "blogLink": false,
+  "followCta": true,
+  "image": "2027-01/2027-01-02-one-page-plan-1.jpg, 2027-01/2027-01-02-one-page-plan-2.jpg",
+  "metricoolUuid": "8573578128249078319",
+  "status": "scheduled",
+  "source": {
+   "title": "The 1-Page Marketing Plan (Allan Dib, 2016) — 9-square grid, via Graham Mann book notes",
+   "publisher": "Allan Dib (book)",
+   "url": "https://grahammann.net/book-notes/1-page-marketing-plan-allan-dib"
+  }
  }
 ]
